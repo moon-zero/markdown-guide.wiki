@@ -242,6 +242,15 @@ https://www.airklass.com
             - list2
 ```
 
+동일한 레벨에서 새로운 리스트 만들지 않고 줄바꿈하고 싶은 경우
+```
+* list1
+* list2
+    * list2
+      list2 text
+      list2 text
+```
+
 html entity 삽입
 ```
 * list1
