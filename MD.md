@@ -118,7 +118,6 @@ __~~strike bold~~__
 \~\~\~\~
 ```
 
-\
 ## thematic break
 
 ```
